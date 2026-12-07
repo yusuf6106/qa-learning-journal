@@ -1,73 +1,75 @@
 # QA Learning Journal
 
-## About
+A practical portfolio documenting my journey and development in Software Testing and Quality Assurance.
 
-This repository documents my journey from Quality Engineering to Software Testing.
+## About Me
 
-The goal of this repository is to improve my manual testing, test design, API testing and automation skills while documenting everything I learn.
+I am a Mechanical and Metallurgical Engineer with 14 years of experience in quality control and quality management, primarily in the plastics industry.
 
----
+Throughout my career, I have gained hands-on experience with quality processes, ERP systems, business workflows, reporting, documentation, and cross-functional collaboration.
 
-## Background
+I am now building on this experience to develop my skills in Software Testing and QA Engineering.
 
-- 13+ years of Quality Engineering experience
-- ERP business process knowledge
-- SQL background
-- Learning Software Testing
-- Transitioning into QA Engineering
-
----
+My goal is to combine my industry knowledge and quality background with software testing methodologies and technical skills.
 
 ## Repository Structure
 
-manual-testing/
+```text
+qa-learning-journal/
+│
+├── manual-testing/
+│   ├── assets/
+│   ├── test-cases/
+│   │   ├── README.md
+│   │   ├── tc-001-show-obsolete-products.md
+│   │   ├── tc-002-stock-consumption-integer-validation.md
+│   │   └── tc-003-discount-rate-equivalence-partitioning.md
+│   │
+│   └── manual-consumption-module.md
+│
+└── README.md
+```
 
-bug-reports/
+Additional sections will be added as the portfolio grows.
 
-test-cases/
+## Current Focus
 
-istqb-notes/
+My current learning and practical work includes:
 
-api-testing/
-
-automation/
-
----
-
-## Goal
-
-Become a Software Test Engineer by building real-world testing knowledge and sharing my learning journey.
-
-## Learning Philosophy
-
-Learn.
-
-Practice.
-
-Document.
-
-Improve.
-
-## Current Progress
-
-- ISTQB Foundation Level
+- ISTQB Certified Tester Foundation Level (CTFL)
 - Manual Testing
-- Test Case Design
-- QA Observation Journal
-- GitHub Portfolio
+- Test Case Design Techniques
+- Equivalence Partitioning
+- Boundary Value Analysis
+- ERP Business Process Testing
+- SQL and MySQL
 
----
+## Upcoming Learning Areas
+
+- API Testing with Postman
+- Playwright Test Automation
+- Selenium WebDriver with Java
+- Test Documentation and Bug Reporting
+
+## Portfolio Approach
+
+This repository contains practical testing examples, test cases, observations, and learning exercises.
+
+My documentation principles:
+
+- Focus on realistic business scenarios.
+- Separate actual observations from assumptions and unconfirmed business rules.
+- Use clear and structured test documentation.
+- Apply appropriate test design techniques.
+- Use anonymized or fictional data in public examples.
+- Continuously improve testing and technical skills.
+
+## Career Objective
+
+My objective is to transition into Software Testing and QA Engineering by combining my 14 years of quality management experience with practical software testing skills.
+
+I aim to build a strong foundation in manual testing, SQL, API testing, and test automation.
 
 ## Learning Philosophy
 
-Learn.
-
-Practice.
-
-Document.
-
-Improve.
-
-Repeat.
-
-Repeat.
+**Learn. Practice. Document. Improve.**
